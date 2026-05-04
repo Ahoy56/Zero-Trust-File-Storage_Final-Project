@@ -1,0 +1,38 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="FileStorageApp.LoginWindow"
+        Width="300" Height="250"
+        Title="Login">
+
+    <Border Background="#0A1F44" Padding="10">
+        <Border Background="#D3D3D3" CornerRadius="10" Padding="20">
+
+            <StackPanel Spacing="10">
+
+                <TextBlock Text="Login"
+                           FontSize="20"
+                           FontWeight="Bold"/>
+
+                <TextBox Name="UsernameBox" Watermark="Username"/>
+
+                <TextBox Name="PasswordBox" Watermark="Password" PasswordChar="*"/>
+
+                <TextBlock Name="ErrorText"
+                Foreground="Red"
+                FontSize="12"
+                Text=""
+                Margin="0,5,0,0"/>
+
+                <Button Content="Login"
+                        Background="Black"
+                        Foreground="White"
+                        Click="Login_Click"/>
+
+
+                    
+            </StackPanel>
+
+        </Border>
+    </Border>
+
+</Window>

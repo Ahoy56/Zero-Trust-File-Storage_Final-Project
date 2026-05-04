@@ -1,0 +1,77 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="FileStorageApp.MainWindow"
+        Width="500"
+        Height="450"
+        Title="File Storage">
+
+    <Border Background="#0A1F44" Padding="10">
+        <Border Background="#D3D3D3" CornerRadius="10" Padding="20">
+
+            <StackPanel Spacing="15">
+
+                <TextBlock Name="WelcomeText"
+                           Foreground="Green"
+                           FontSize="14"
+                           HorizontalAlignment="Right"/>
+
+                <TextBlock Text="File Storage"
+                           FontSize="24"
+                           FontWeight="Bold"
+                           Foreground="Black"/>
+
+                <StackPanel Orientation="Horizontal" Spacing="10">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+
+                     <Button Name="UploadButton"
+                        Content="Upload"
+                        Width="100"
+                      Background="Black"
+                     Foreground="White"
+                     Click="Upload_Click"/>
+
+                     <Button Name="OpenButton"
+                        Content="Open"
+                        Width="100"
+                        Background="Black"
+                      Foreground="White"
+                      Click="Open_Click"/>
+
+                       <Button Name="RefreshButton"
+                         Content="Refresh"
+                         Width="100"
+                          Background="Black"
+                         Foreground="White"
+                          Click="Refresh_Click"/>
+
+                        <Button Name="LogoutButton"
+                        Content="Logout"
+                         Width="100"
+                          Background="Black"
+                        Foreground="White"
+                        HorizontalAlignment="Right"
+                        Click="Logout_Click"/>
+
+                        <Button Name="DeleteButton"
+                        Content="Delete"
+                        Width="100"
+                        Background="Black"
+                        Foreground="White"
+                        Click="Delete_Click"/>
+                        
+                        <TextBlock Name="StatusText"
+                        Foreground="Red"
+                        FontSize="12"/>
+</StackPanel>
+                </StackPanel>
+
+                <Border Background="White" CornerRadius="5" Padding="5">
+                    <ListBox Name="FileListBox" Height="250"/>
+                </Border>
+
+            </StackPanel>
+
+        </Border>
+    </Border>
+
+</Window>
